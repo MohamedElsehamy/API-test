@@ -1,0 +1,33 @@
+{
+	"info": {
+		"_postman_id": "d900b1f1-d96a-48bf-802e-6127b12317f7",
+		"name": "Hello API",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+		"_exporter_id": "47695756",
+		"_collection_link": "https://mohamedelsehamy04-4741193.postman.co/workspace/Mohamed-Elsehamy's-Workspace~d284079a-6459-41cd-853f-c6792d75268c/collection/47695756-d900b1f1-d96a-48bf-802e-6127b12317f7?action=share&source=collection_link&creator=47695756"
+	},
+	"item": [
+		{
+			"name": "New Request",
+			"request": {
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "http://127.0.0.1:8000/",
+					"protocol": "http",
+					"host": [
+						"127",
+						"0",
+						"0",
+						"1"
+					],
+					"port": "8000",
+					"path": [
+						""
+					]
+				}
+			},
+			"response": []
+		}
+	]
+}
